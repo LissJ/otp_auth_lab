@@ -52,62 +52,45 @@ otp-lab/
 
 ## Instalação
 
-Clone o projeto:
-
-git clone https://github.com/SEU_USUARIO/otp-lab.git
-
-Entre na pasta:
-
-cd otp-lab
-
 Crie o ambiente virtual:
 
 Windows:
-python -m venv venv
-
-Linux:
-python3 -m venv venv
+`python -m venv venv`
 
 Ative o ambiente virtual:
 
 Windows CMD:
-venv\Scripts\activate
-
-PowerShell:
-venv\Scripts\Activate.ps1
-
-Linux:
-source venv/bin/activate
+`venv\Scripts\activate`
 
 Instale as dependências:
 
-pip install -r requirements.txt
+`pip install -r requirements.txt`
 
 ## Execução
 
 HMAC:
 
-python src/01_hmac.py
+`python src/01_hmac.py`
 
 HOTP:
 
-python src/02_hotp.py
+`python src/02_hotp.py`
 
 TOTP:
 
-python src/03_totp.py
+`python src/03_totp.py`
 
 Verificação:
 
-python src/04_verify.py
+`python src/04_verify.py`
 
 PyOTP:
 
-python src/05_pyotp.py
+`python src/05_pyotp.py`
 
 Google Authenticator:
 
-python src/06_terminal_auth.py
+`python src/06_terminal_auth.py`
 
 ## QR Code
 
