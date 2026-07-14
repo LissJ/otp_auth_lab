@@ -36,8 +36,8 @@ O servidor e o aplicativo executam o mesmo algoritmo usando o mesmo segredo e o 
 
 ## Estrutura do projeto
 
+```text
 otp-lab/
-`
 ├── src/
 │   ├── 01_hmac.py
 │   ├── 02_hotp.py
@@ -49,7 +49,8 @@ otp-lab/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
-`
+```
+
 ## Instalação
 
 Crie o ambiente virtual:
